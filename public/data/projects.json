@@ -55,6 +55,14 @@
       "stars": 0,
       "language": "Go",
       "url": "https://github.com/twinc1ty/Battleship-Server"
+    },
+    {
+      "owner": "twinc1ty",
+      "name": "parcel-wars",
+      "description": "Parcel Wars!",
+      "stars": 0,
+      "language": "HTML",
+      "url": "https://github.com/twinc1ty/parcel-wars"
     }
   ]
 }
